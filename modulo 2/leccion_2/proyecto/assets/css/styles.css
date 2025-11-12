@@ -1,0 +1,81 @@
+/* reset general de la pagina*/
+* {
+    font-family: 'Quicksand', sans-serif;
+    margin: 5px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+}
+
+body {
+    background-color: lightblue;
+}
+
+header,
+main,
+footer {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+ul,
+li {
+    display: inline;
+}
+
+h1,
+h4 {
+    text-align: center;
+    color: red;
+}
+
+article {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+
+#contacto {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+
+.figure,
+figcaption {
+    padding: 2px;
+}
+
+img {
+    width: 400px;
+    height: 300px;
+
+}
+
+.figure {
+    display: flex;
+    flex-direction: column;
+    width: 70vw;
+    height: auto;
+    align-items: center;
+
+}
+
+section {
+    width: 70%;
+}
+
+nav {
+    position: relative;
+    justify-content: flex-start;
+    padding: 5px;
+    margin: auto;
+}
+
+.costado {
+    width: 40%;
+}
