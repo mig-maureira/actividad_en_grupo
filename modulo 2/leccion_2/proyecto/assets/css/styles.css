@@ -6,11 +6,12 @@
     box-sizing: border-box;
     font-family: 'Quicksand', sans-serif;
     font-size: 100%;
+
 }
 
 /* 🔹 Fondo general */
 body {
-    background-color: lightblue;
+    background-color: rgb(92, 27, 2);
 }
 
 /* 🔹 Estructura general */
@@ -23,17 +24,31 @@ footer {
     justify-content: center;
 }
 
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    background-color: orange;
+
+}
+
 /* 🔹 Listas en línea */
-ul, li {
+ul,
+li {
     display: inline;
     list-style: none;
+    color: white;
 }
 
 /* 🔹 Títulos */
-h1, h4 {
+h1,
+h4 {
     text-align: center;
     color: red;
 }
+
 
 /* 🔹 Contenedores principales */
 article,
@@ -46,6 +61,7 @@ article,
 figure,
 figcaption {
     padding: 2px;
+    color: aliceblue;
 }
 
 figure {
@@ -55,10 +71,11 @@ figure {
     width: 70vw;
 }
 
-img {
+.image {
     width: 400px;
     height: 300px;
-    object-fit: cover; /* mejora visual sin deformar */
+    object-fit: cover;
+    /* mejora visual sin deformar */
 }
 
 /* 🔹 Secciones y navegación */
@@ -76,4 +93,9 @@ nav {
 /* 🔹 Elementos laterales */
 .costado {
     width: 40%;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
 }
