@@ -1,81 +1,79 @@
-/* reset general de la pagina*/
+/* 🔹 Reset general */
 * {
-    font-family: 'Quicksand', sans-serif;
-    margin: 5px;
     margin: 0;
     padding: 0;
     border: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
     font-size: 100%;
 }
 
+/* 🔹 Fondo general */
 body {
     background-color: lightblue;
 }
 
+/* 🔹 Estructura general */
 header,
 main,
 footer {
     display: flex;
-    flex-wrap: nowrap;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
 
-ul,
-li {
+/* 🔹 Listas en línea */
+ul, li {
     display: inline;
+    list-style: none;
 }
 
-h1,
-h4 {
+/* 🔹 Títulos */
+h1, h4 {
     text-align: center;
     color: red;
 }
 
-article {
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: center;
-}
-
+/* 🔹 Contenedores principales */
+article,
 #contacto {
     display: flex;
-    flex-wrap: nowrap;
     justify-content: center;
 }
 
-.figure,
+/* 🔹 Imágenes y figuras */
+figure,
 figcaption {
     padding: 2px;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70vw;
 }
 
 img {
     width: 400px;
     height: 300px;
-
+    object-fit: cover; /* mejora visual sin deformar */
 }
 
-.figure {
-    display: flex;
-    flex-direction: column;
-    width: 70vw;
-    height: auto;
-    align-items: center;
-
-}
-
+/* 🔹 Secciones y navegación */
 section {
     width: 70%;
 }
 
 nav {
-    position: relative;
+    display: flex;
     justify-content: flex-start;
     padding: 5px;
     margin: auto;
 }
 
+/* 🔹 Elementos laterales */
 .costado {
     width: 40%;
 }
